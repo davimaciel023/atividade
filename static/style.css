@@ -1,0 +1,47 @@
+body{
+    font-family:Arial;
+    background:#1e1e1e;
+    color:white;
+    text-align:center;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin-top:40px;
+}
+
+.estrutura{
+    border:1px solid white;
+    padding:20px;
+    width:300px;
+}
+
+.linha{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.node{
+    background:#3498db;
+    padding:10px;
+    margin:5px;
+    border-radius:6px;
+    min-width:30px;
+}
+
+.seta{
+    margin:5px;
+    font-size:20px;
+}
+
+.pilha{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-top:20px;
+}

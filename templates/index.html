@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="/static/style.css">
+    <title>Visualizador de Estruturas</title>
+</head>
+
+<body>
+
+    <h1>Visualização de Estruturas de Dados</h1>
+
+    <div class="container">
+
+        <div class="estrutura">
+
+            <h2>Lista Encadeada</h2>
+
+            <form action="/lista/add" method="post">
+                <input name="valor">
+                <button>Inserir</button>
+            </form>
+
+            <a href="/lista/remove">
+                <button>Remover</button>
+            </a>
+
+            <div class="linha">
+
+                {% for item in lista %}
+
+                    <div class="node">{{item}}</div>
+
+                    {% if not loop.last %}
+                        <div class="seta">→</div>
+                    {% endif %}
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+
+        <div class="estrutura">
+
+            <h2>Fila (FIFO)</h2>
+
+            <form action="/fila/add" method="post">
+                <input name="valor">
+                <button>Entrar</button>
+            </form>
+
+            <a href="/fila/remove">
+                <button>Sair</button>
+            </a>
+
+            <div class="linha">
+
+                {% for item in fila %}
+                    <div class="node">{{item}}</div>
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+
+        <div class="estrutura">
+
+            <h2>Pilha (LIFO)</h2>
+
+            <form action="/pilha/add" method="post">
+                <input name="valor">
+                <button>Push</button>
+            </form>
+
+            <a href="/pilha/remove">
+                <button>Pop</button>
+            </a>
+
+            <div class="pilha">
+
+                {% for item in pilha %}
+                    <div class="node">{{item}}</div>
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
